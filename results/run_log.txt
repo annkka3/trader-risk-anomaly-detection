@@ -1,0 +1,4 @@
+risk_tier  traders  avg_win_rate  avg_drawdown  total_payout  avg_accounts_per_ip
+      low      800      0.550623     12.293497 373849.098633             1.563750
+   medium       15      0.832790     38.767376 180462.851870             7.200000
+     high       35      0.870186     44.139987 592859.274095            11.342857
